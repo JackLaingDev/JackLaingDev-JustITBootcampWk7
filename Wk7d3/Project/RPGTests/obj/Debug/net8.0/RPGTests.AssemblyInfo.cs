@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RPGTests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+22748e0707804c247d932c2dfa971f14b86d3050")]
 [assembly: System.Reflection.AssemblyProductAttribute("RPGTests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RPGTests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

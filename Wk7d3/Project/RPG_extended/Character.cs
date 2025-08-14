@@ -55,13 +55,28 @@ public abstract class Character
 
     public bool HasDied()
     {
-        return _stats[0] <= 0;
+        return _stats[0] <= 0;                         // True if less than 0 Health
     }
 
     public virtual string Attack(Character target)
     {
+        // Get players damage
         int damage = GetAttack();
-        target.TakeDamage(damage);
+
+        // Get enemy's defense
+        int targetDefense = target.GetDefense();
+
+        // Defense affects damage by working out the percentage size difference, and adding that to attack.
+        // EXAMPLE:
+        // damage = 10
+        // defense = 15
+        // defenseImpact = 0.66
+        // finalDamage = damage * 0.66 = round(6.6) = 7
+        double defenseImpact = (double)damage / targetDefense;                      // Cast to double to avoid integer division bugs
+        double finalDamage = Math.Round(damage * defenseImpact);
+
+
+        target.TakeDamage((int)finalDamage);
         return "";
     }
 }

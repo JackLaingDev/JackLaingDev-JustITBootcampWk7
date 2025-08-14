@@ -42,6 +42,8 @@ public class Game
     {
         _isRunning = true;
         Console.WriteLine("To navigate menus, enter the number of your desired option!");
+
+        // Begins main game loop
         while (_isRunning)
         {
             DisplayHUD();
@@ -59,6 +61,8 @@ public class Game
     public void DisplayHUD()
     {
         Console.WriteLine("========HUD========");
+
+        // Lists all of the menu options in console
         for (int i = 0; i < _menuOptions.Count(); i++)
         {
             Console.WriteLine($"{i + 1}. {_menuOptions[i]}");
@@ -257,16 +261,23 @@ public class Game
 
     public void GiveRewards()
     {
+        // Create random object for random numbers
         Random rand = new Random();
 
+        // Gets a random amount of items to reward between 0-9
         int amountOfItems = rand.Next(10);
         List<string> rewards = new List<string>();
 
         for (int i = 0; i < amountOfItems; i++)
         {
+            // Get a random item from the _items options
             int randomItemIndex = rand.Next(_items.Count());
             Item randomItem = _items[randomItemIndex];
+
+            // Add to player inventory
             _player.PickUpItem(randomItem);
+
+            // Add to rewards list to display to user
             rewards.Add(randomItem.getName());
         }
         Console.WriteLine($"Here are your rewards:\n {string.Join(", ", rewards)}");

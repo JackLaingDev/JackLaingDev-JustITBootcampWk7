@@ -41,3 +41,4 @@ C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\Project\RPG_extended\obj\Debug\n
 C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\Project\RPG_extended\obj\Debug\net8.0\RPG.pdb
 C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\Project\RPG_extended\obj\Debug\net8.0\RPG.genruntimeconfig.cache
 C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\Project\RPG_extended\obj\Debug\net8.0\ref\RPG.dll
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\Project\RPG_extended\obj\Debug\net8.0\RPG.sourcelink.json

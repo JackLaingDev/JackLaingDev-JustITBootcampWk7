@@ -6,7 +6,7 @@ public class Player : Character
     private List<Item> _inventory;
 
 
-    public Player(string name) : base(name, 100, 100, 14, 17)
+    public Player(string name) : base(name, 100, 100, 20, 19)
     {
         this._inventory = new List<Item>();
     }
