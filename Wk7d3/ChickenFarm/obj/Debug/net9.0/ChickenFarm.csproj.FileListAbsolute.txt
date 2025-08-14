@@ -1,0 +1,14 @@
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/bin/Debug/net9.0/ChickenFarm
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/bin/Debug/net9.0/ChickenFarm.deps.json
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/bin/Debug/net9.0/ChickenFarm.runtimeconfig.json
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/bin/Debug/net9.0/ChickenFarm.dll
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/bin/Debug/net9.0/ChickenFarm.pdb
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/obj/Debug/net9.0/ChickenFarm.GeneratedMSBuildEditorConfig.editorconfig
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/obj/Debug/net9.0/ChickenFarm.AssemblyInfoInputs.cache
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/obj/Debug/net9.0/ChickenFarm.AssemblyInfo.cs
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/obj/Debug/net9.0/ChickenFarm.csproj.CoreCompileInputs.cache
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/obj/Debug/net9.0/ChickenFarm.dll
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/obj/Debug/net9.0/refint/ChickenFarm.dll
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/obj/Debug/net9.0/ChickenFarm.pdb
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/obj/Debug/net9.0/ChickenFarm.genruntimeconfig.cache
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ChickenFarm/obj/Debug/net9.0/ref/ChickenFarm.dll

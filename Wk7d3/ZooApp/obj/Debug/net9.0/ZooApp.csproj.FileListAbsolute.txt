@@ -1,0 +1,14 @@
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/bin/Debug/net9.0/ZooApp
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/bin/Debug/net9.0/ZooApp.deps.json
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/bin/Debug/net9.0/ZooApp.runtimeconfig.json
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/bin/Debug/net9.0/ZooApp.dll
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/bin/Debug/net9.0/ZooApp.pdb
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/obj/Debug/net9.0/ZooApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/obj/Debug/net9.0/ZooApp.AssemblyInfoInputs.cache
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/obj/Debug/net9.0/ZooApp.AssemblyInfo.cs
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/obj/Debug/net9.0/ZooApp.csproj.CoreCompileInputs.cache
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/obj/Debug/net9.0/ZooApp.dll
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/obj/Debug/net9.0/refint/ZooApp.dll
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/obj/Debug/net9.0/ZooApp.pdb
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/obj/Debug/net9.0/ZooApp.genruntimeconfig.cache
+/Users/annahenderson/Documents/justIT/cohorts/C3_June2025/week_7/day_3/ZooApp/obj/Debug/net9.0/ref/ZooApp.dll

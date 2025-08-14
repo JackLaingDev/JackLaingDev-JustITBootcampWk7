@@ -1,0 +1,14 @@
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\obj\Debug\net8.0\ChickenFarm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\obj\Debug\net8.0\ChickenFarm.AssemblyInfoInputs.cache
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\obj\Debug\net8.0\ChickenFarm.AssemblyInfo.cs
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\obj\Debug\net8.0\ChickenFarm.csproj.CoreCompileInputs.cache
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\bin\Debug\net8.0\ChickenFarm.exe
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\bin\Debug\net8.0\ChickenFarm.deps.json
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\bin\Debug\net8.0\ChickenFarm.runtimeconfig.json
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\bin\Debug\net8.0\ChickenFarm.dll
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\bin\Debug\net8.0\ChickenFarm.pdb
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\obj\Debug\net8.0\ChickenFarm.dll
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\obj\Debug\net8.0\refint\ChickenFarm.dll
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\obj\Debug\net8.0\ChickenFarm.pdb
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\obj\Debug\net8.0\ChickenFarm.genruntimeconfig.cache
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d3\ChickenFarm\obj\Debug\net8.0\ref\ChickenFarm.dll

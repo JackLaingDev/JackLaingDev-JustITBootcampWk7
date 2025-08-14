@@ -1,0 +1,14 @@
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\bin\Debug\net8.0\KennelSystem.exe
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\bin\Debug\net8.0\KennelSystem.deps.json
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\bin\Debug\net8.0\KennelSystem.runtimeconfig.json
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\bin\Debug\net8.0\KennelSystem.dll
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\bin\Debug\net8.0\KennelSystem.pdb
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\obj\Debug\net8.0\KennelSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\obj\Debug\net8.0\KennelSystem.AssemblyInfoInputs.cache
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\obj\Debug\net8.0\KennelSystem.AssemblyInfo.cs
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\obj\Debug\net8.0\KennelSystem.csproj.CoreCompileInputs.cache
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\obj\Debug\net8.0\KennelSystem.dll
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\obj\Debug\net8.0\refint\KennelSystem.dll
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\obj\Debug\net8.0\KennelSystem.pdb
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\obj\Debug\net8.0\KennelSystem.genruntimeconfig.cache
+C:\Users\jackl\source\vscode\bootcamp\Wk7\Wk7d2\Kennel\KennelSystem\obj\Debug\net8.0\ref\KennelSystem.dll
